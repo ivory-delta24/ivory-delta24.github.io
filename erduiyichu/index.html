@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二对一初体验_双人陪伴服务新手指南_一对一私享体验</title>
+<meta name="description" content="二对一初体验品牌官网，专注双人陪伴式服务体验，提供一对一私享与二对一初体验流程解析、体验项目、常见问答与预约说明，帮助新手快速了解并安心开启首次体验。">
+<meta name="keywords" content="二对一初体验,双人陪伴,一对一私享,首次体验,体验流程,预约指南">
+<meta name="author" content="二对一初体验">
+<meta property="og:title" content="二对一初体验_双人陪伴服务新手指南_一对一私享体验">
+<meta property="og:description" content="了解二对一初体验的服务理念、体验流程、项目内容与常见问答，安心开启你的第一次双人陪伴体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#132b3a;
+  --ink-soft:#3c5a6b;
+  --brand:#0e7c86;
+  --brand-deep:#0a5c64;
+  --brand-light:#d7f0f1;
+  --accent:#e8863c;
+  --accent-soft:#fbe6d6;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --line:#dbe7ea;
+  --shadow:0 10px 30px rgba(14,60,70,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.08rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.section{padding:60px 0}
+.section-head{max-width:760px;margin-bottom:34px}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-light);
+  padding:4px 12px;border-radius:999px;margin-bottom:12px;font-weight:600;
+}
+.lead{color:var(--ink-soft);font-size:1.02rem}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;background:#fff;padding:10px 16px;border-radius:8px;z-index:99}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;color:var(--brand-deep);white-space:nowrap}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:0 0 0 4px var(--brand-light)}
+.nav-links{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:8px 12px;border-radius:999px;font-size:.94rem;
+  color:var(--ink-soft);transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-deep);outline:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0a5c64 0%,#0e7c86 45%,#22a0a8 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:60vw;height:60vw;max-width:640px;max-height:640px;
+  background:radial-gradient(circle,rgba(232,134,60,.35),transparent 62%);border-radius:50%;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:72px 0}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ffd9b3}
+.hero p{color:#d7eef0;max-width:34em}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,134,60,.35)}
+.btn-primary:hover{background:#d1732c;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.28)}
+.hero-stats{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap;list-style:none;padding:0}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffd9b3}
+.hero-stats span{font-size:.85rem;color:#cfebed}
+
+/* trust bar */
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust-inner{display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:space-between;padding:18px 0;font-size:.9rem;color:var(--ink-soft)}
+.trust-inner b{color:var(--brand-deep)}
+
+/* cards */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(14,60,70,.13);border-color:var(--brand-light)}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;margin-bottom:14px;font-size:1.1rem;
+}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-soft);margin-bottom:0;font-size:.96rem}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:22px;grid-template-columns:repeat(4,1fr)}
+.step{
+  background:#fff;border-radius:var(--radius);padding:26px 22px;border:1px solid var(--line);
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2rem;font-weight:800;color:var(--brand-light);
+  position:absolute;top:12px;right:18px;line-height:1;
+}
+.step h3{font-size:1.06rem}
+.step p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 18px;border-radius:999px;cursor:pointer;font-size:.9rem;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.search-box input{
+  flex:1 1 260px;padding:12px 18px;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-light);border-color:var(--brand)}
+.search-hint{font-size:.88rem;color:var(--ink-soft);min-height:1.4em;width:100%}
+.exp-item{display:flex;flex-direction:column;gap:10px}
+.exp-item .tagline{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.tag{font-size:.76rem;background:var(--accent-soft);color:#a3571c;padding:3px 10px;border-radius:999px;font-weight:600}
+.exp-img{border-radius:12px;overflow:hidden;aspect-ratio:16/10}
+.exp-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .exp-img img{transform:scale(1.05)}
+.price{font-weight:700;color:var(--brand-deep)}
+.empty-tip{padding:26px;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* actions */
+.action-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:.84rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#fdeee3;border-color:var(--accent);color:#b25f1f;font-weight:600}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+.story-grid figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.story-list{list-style:none;padding:0;margin:0}
+.story-list li{padding-left:30px;position:relative;margin-bottom:14px;color:var(--ink-soft)}
+.story-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--brand);
+  width:20px;height:20px;border-radius:50%;font-size:.72rem;display:flex;align-items:center;justify-content:center;
+}
+
+/* guests / voices */
+.voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.voice p{font-style:normal;color:var(--ink-soft);font-size:.96rem}
+.voice .who{display:flex;align-items:center;gap:12px;margin-top:auto}
+.voice .who img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.voice .who b{font-size:.92rem;display:block}
+.voice .who span{font-size:.8rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;
+  font-size:1rem;font-weight:600;font-family:inherit;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .sign{font-size:1.3rem;color:var(--brand);transition:transform .25s;line-height:1}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px}
+.faq-a p{color:var(--ink-soft);font-size:.95rem;padding-top:0;margin:0 0 18px}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(135deg,#0a5c64,#0e7c86);
+  color:#fff;border-radius:22px;padding:48px 40px;text-align:center;
+  box-shadow:0 20px 44px rgba(10,92,100,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d7eef0;max-width:640px;margin:0 auto 24px}
+
+/* footer */
+footer{background:#0b2028;color:#b8cdd4;padding:52px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer p,footer li{font-size:.9rem;color:#9fb8c0}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:8px}
+footer a{color:#b8cdd4}
+footer a:hover{color:#ffd9b3}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#7d99a3}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,32,40,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:110;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:28px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.5em}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal .close-x{float:right;border:none;background:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);line-height:1}
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(14,124,134,.4);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:focus-visible{outline:3px solid var(--accent)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:52px 0}
+  .hero::after{display:none}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:12px 6vw 18px;gap:4px;
+    box-shadow:0 14px 26px rgba(9,32,40,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:11px 14px}
+  .burger{display:flex}
+  .section{padding:44px 0}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+  .cta-band{padding:34px 22px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+  h2{font-size:1.35rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"二对一初体验",
+  "alternateName":"二对一初体验双人陪伴服务",
+  "url":"https://www.erduiyi-chutiyan.example",
+  "description":"二对一初体验是一个面向首次接触双人陪伴服务人群的体验品牌，提供体验流程讲解、项目预约与一对一私享体验说明。",
+  "foundingDate":"2021-05-18",
+  "slogan":"让第一次体验，被两个人温柔以待",
+  "areaServed":"中国",
+  "knowsAbout":["二对一初体验","双人陪伴","一对一私享体验","首次体验指南"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"客户服务",
+    "telephone":"+86-400-000-2026",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header>
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>二对一初体验</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro" class="active">品牌理念</a></li>
+        <li><a href="#flow">初体验流程</a></li>
+        <li><a href="#programs">体验项目</a></li>
+        <li><a href="#story">真实感受</a></li>
+        <li><a href="#voices">体验者说</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">二对一初体验，<br><em>让第一次被两个人温柔以待</em></h1>
+        <p>面对陌生的双人陪伴服务，很多人最大的顾虑不是价格，而是不知道该做什么、该怎么开始。二对一初体验把第一次拆成清晰的几个步骤，由两位陪伴者分别负责节奏把控与内容引导，让你不必硬撑、不必假装熟练，安静地完成属于自己的首次体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看体验项目</a>
+          <a class="btn btn-ghost" href="#flow">了解初体验流程</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>2 对 1</strong><span>双人陪伴配置</span></li>
+          <li><strong>6 步</strong><span>初学者友好流程</span></li>
+          <li><strong>30 分钟</strong><span>免费需求沟通</span></li>
+          <li><strong>98%</strong><span>体验者愿意复购</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="两位陪伴者与体验者围坐交流，展示二对一初体验的轻松氛围" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="trust" aria-label="服务承诺">
+    <div class="wrap trust-inner">
+      <span><b>身份审核</b>·陪伴者资料双人复核</span>
+      <span><b>费用透明</b>·下单前一次说清</span>
+      <span><b>全程沟通</b>·节奏随时可调整</span>
+      <span><b>隐私保护</b>·信息仅内部留存</span>
+      <span><b>城市覆盖</b>·已落地 18 座城市</span>
+    </div>
+  </div>
+
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">品牌理念</span>
+        <h2 id="introTitle">二对一初体验，到底在“体验”什么</h2>
+        <p class="lead">它不是把陌生人凑在一起的热闹，而是把“第一次”的紧张交给两个人分担。一个人负责陪你把流程走顺，另一个人负责留意你的状态，让你在陌生的场景里始终有一个可以对视、可以求助的支点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">初</div>
+          <h3>零基础也能开始</h3>
+          <p>没有经验不会成为门槛。两位陪伴者会在正式开始前完成一次简短的需求确认，把你的舒适边界、可接受节奏与不喜欢的环节逐一记录，二对一初体验的第一件事是“先问清楚”，而不是“先做起来”。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">双</div>
+          <h3>两个人的分工感</h3>
+          <p>主陪伴者负责节奏与内容推进，副陪伴者负责观察与补位。当你不确定要不要继续时，副陪伴者会先接住话题，让拒绝变得自然；这种二对一的配置，就是为犹豫与不确定准备的缓冲带。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">一</div>
+          <h3>一对一私享时段</h3>
+          <p>在多数体验项目中，我们保留了 30 分钟的一对一私享时段。你可以单独与主陪伴者复盘刚才的感受，把“人多不好意思说”的部分讲完。二对一初体验因为这段留白，而更接近真实需求。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#fff" id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">初体验流程</span>
+        <h2 id="flowTitle">第一次二对一初体验，六步就能走顺</h2>
+        <p class="lead">从预约到离场，我们把二对一初体验的每个环节都写成了可预期的步骤。你可以提前知道会遇到谁、聊什么、怎么结束，把注意力留给感受本身。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求沟通</h3>
+          <p>30 分钟线上沟通，说明初次体验的期待与顾虑，客服据此匹配陪伴者组合。</p>
+        </article>
+        <article class="step">
+          <h3>双人匹配</h3>
+          <p>根据性格、兴趣与城市，给出两组二对一候选组合，可更换一次，满意再确认。</p>
+        </article>
+        <article class="step">
+          <h3>见面破冰</h3>
+          <p>在约定的公共空间见面，由副陪伴者引导开场话题，避免冷场与尴尬。</p>
+        </article>
+        <article class="step">
+          <h3>体验推进</h3>
+          <p>按所选项目顺序进行，主陪伴者把控节奏，随时可以暂停或调整内容。</p>
+        </article>
+        <article class="step">
+          <h3>私享复盘</h3>
+          <p>30 分钟一对一交流，主陪伴者记录反馈，副陪伴者不参与，保证表达自在。</p>
+        </article>
+        <article class="step" style="grid-column:span 1">
+          <h3>离场与回访</h3>
+          <p>结束前确认无遗留问题，48 小时内一次回访，收集可改进的细节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="programs" aria-labelledby="programsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">体验项目</span>
+        <h2 id="programsTitle">按你的状态，挑一个合适的初体验</h2>
+        <p class="lead">不同的人对“第一次”的期待不一样，有人想安静聊天，有人想一起做事。以下项目均按二对一初体验配置，可按关键词筛选，也能直接搜索。</p>
+      </div>
+      <div class="search-box">
+        <label for="progSearch" class="skip">搜索体验项目</label>
+        <input id="progSearch" type="search" placeholder="输入关键词，如：安静、咖啡、城市漫步" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+        <p class="search-hint" id="searchHint" role="status" aria-live="polite">共 6 个项目，点击标签或输入关键词开始筛选。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="项目标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="安静">安静</button>
+        <button class="chip" data-tag="对话">对话</button>
+        <button class="chip" data-tag="城市">城市</button>
+        <button class="chip" data-tag="手作">手作</button>
+        <button class="chip" data-tag="晚场">晚场</button>
+      </div>
+
+      <div class="grid grid-3" id="programGrid">
+        <article class="card exp-item" data-tags="安静 对话" data-text="安静对话双人陪伴倾听">
+          <div class="exp-img"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="二对一初体验安静对话项目，两人陪伴一人在窗边交谈" loading="lazy" width="700" height="440"></div>
+          <h3>安静对话 · 90 分钟</h3>
+          <p>适合不想应酬、只想有人认真听你说话的人。两位陪伴者轮流倾听与回应，话题由你决定。</p>
+          <div class="tagline"><span class="tag">安静</span><span class="tag">对话</span><span class="price">¥ 380 起</span></div>
+          <div class="action-row">
+            <button class="mini-btn like-btn" data-key="p1" type="button">♥ 喜欢 <span class="num">126</span></button>
+            <button class="mini-btn save-btn" data-key="p1" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#programs">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card exp-item" data-tags="城市 对话" data-text="城市漫步双人陪伴街区边走边聊">
+          <div class="exp-img"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="城市漫步二对一初体验，两名陪伴者陪体验者走过街区" loading="lazy" width="700" height="440"></div>
+          <h3>城市漫步 · 120 分钟</h3>
+          <p>边走边聊比面对面更容易放松。路线避开喧闹主街，中途安排一次坐下来的休息与补水。</p>
+          <div class="tagline"><span class="tag">城市</span><span class="tag">对话</span><span class="price">¥ 460 起</span></div>
+          <div class="action-row">
+            <button class="mini-btn like-btn" data-key="p2" type="button">♥ 喜欢 <span class="num">203</span></button>
+            <button class="mini-btn save-btn" data-key="p2" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#programs">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card exp-item" data-tags="手作 安静" data-text="手作工坊双人陪伴陶艺咖啡手冲">
+          <div class="exp-img"><img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=700&q=70" alt="手作工坊二对一初体验，陪伴者与体验者一起完成陶艺作品" loading="lazy" width="700" height="440"></div>
+          <h3>手作工坊 · 150 分钟</h3>
+          <p>用共同完成一件小作品代替找话题。手上有事做，尴尬自然减少，成品可以带走。</p>
+          <div class="tagline"><span class="tag">手作</span><span class="tag">安静</span><span class="price">¥ 520 起</span></div>
+          <div class="action-row">
+            <button class="mini-btn like-btn" data-key="p3" type="button">♥ 喜欢 <span class="num">167</span></button>
+            <button class="mini-btn save-btn" data-key="p3" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#programs">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card exp-item" data-tags="晚场 安静" data-text="晚场咖啡双人陪伴夜聊放松">
+          <div class="exp-img"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=700&q=70" alt="晚场咖啡二对一初体验，两位陪伴者与体验者在咖啡馆夜谈" loading="lazy" width="700" height="440"></div>
+          <h3>晚场咖啡 · 100 分钟</h3>
+          <p>下班后最需要的往往不是热闹。灯光柔和的咖啡馆里，二对一初体验更像一次不带压力的收尾。</p>
+          <div class="tagline"><span class="tag">晚场</span><span class="tag">安静</span><span class="price">¥ 420 起</span></div>
+          <div class="action-row">
+            <button class="mini-btn like-btn" data-key="p4" type="button">♥ 喜欢 <span class="num">311</span></button>
+            <button class="mini-btn save-btn" data-key="p4" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#programs">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card exp-item" data-tags="对话 城市" data-text="展馆同行双人陪伴看展讲解讨论">
+          <div class="exp-img"><img src="https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=700&q=70" alt="展馆同行二对一初体验，陪伴者与体验者一起看展交流" loading="lazy" width="700" height="440"></div>
+          <h3>展馆同行 · 120 分钟</h3>
+          <p>把话题交给展品，两位陪伴者分别从不同角度给出看法，适合不爱主动开场的体验者。</p>
+          <div class="tagline"><span class="tag">对话</span><span class="tag">城市</span><span class="price">¥ 440 起</span></div>
+          <div class="action-row">
+            <button class="mini-btn like-btn" data-key="p5" type="button">♥ 喜欢 <span class="num">142</span></button>
+            <button class="mini-btn save-btn" data-key="p5" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#programs">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card exp-item" data-tags="晚场 手作 城市" data-text="城市夜行双人陪伴夜景观景台收尾">
+          <div class="exp-img"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="城市夜行二对一初体验，三人一起在城市夜景前停留" loading="lazy" width="700" height="440"></div>
+          <h3>城市夜行 · 110 分钟</h3>
+          <p>从街角走到观景台，用移动和夜景替代密集对话，适合说完开场白就没词的人。</p>
+          <div class="tagline"><span class="tag">晚场</span><span class="tag">城市</span><span class="price">¥ 480 起</span></div>
+          <div class="action-row">
+            <button class="mini-btn like-btn" data-key="p6" type="button">♥ 喜欢 <span class="num">188</span></button>
+            <button class="mini-btn save-btn" data-key="p6" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#programs">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的项目，换一个关键词试试，或直接联系客服为你匹配二对一组合。</p>
+    </div>
+  </section>
+
+  <section class="section" style="background:#fff" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">真实感受</span>
+        <h2 id="storyTitle">二对一初体验的细节，藏在流程之外</h2>
+      </div>
+      <div class="story-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=70" alt="二对一初体验结束后，两位陪伴者与体验者轻松道别" loading="lazy" width="900" height="620">
+        </figure>
+        <div>
+          <h3>被照顾到的，往往是没人说的部分</h3>
+          <p>第一次体验的人，很少会把“我有点怕冷场”“我不太会拒绝”说出口。二对一初体验在流程设计上留了两个位置给这些沉默的需求：一个是副陪伴者的观察位，一个是结束前的一对一复盘位。</p>
+          <ul class="story-list">
+            <li>开场不强制自我介绍，先由副陪伴者带一句轻松的话题。</li>
+            <li>中途设置可暂停信号，一个手势就能让节奏慢下来。</li>
+            <li>私享时段独立进行，另一人不在场，减少社交压力。</li>
+            <li>离场时可选择不互留联系方式，客服代为转达感谢。</li>
+            <li>回访只问体验细节，不追问个人隐私与情绪。</li>
+          </ul>
+          <p style="margin-top:16px"><button class="btn btn-primary" id="openApply" type="button">预约一次初体验</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">体验者说</span>
+        <h2 id="voicesTitle">他们把第一次交给我们</h2>
+        <p class="lead">以下是来自不同城市体验者的真实反馈。为保护隐私，姓名均使用化名，项目信息与二对一初体验的实际流程保持一致。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="voice">
+          <p>“原本以为二对一会很怪，结果发现两个人在场反而让我不用硬找话。我只需要回应，节奏是他们在带。晚场咖啡结束时，我已经能自然地说下次再约了。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=70" alt="体验者林女士的头像" loading="lazy" width="100" height="100">
+            <div><b>林女士</b><span>杭州 · 晚场咖啡</span></div>
+          </div>
+        </article>
+        <article class="voice">
+          <p>“手作工坊那场，我们三个人一起做陶艺，手上都是泥，反而聊得最开。二对一初体验最打动我的是，结束后还会问我哪里不舒服，而不是只问满不满意。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=70" alt="体验者陈先生的头像" loading="lazy" width="100" height="100">
+            <div><b>陈先生</b><span>成都 · 手作工坊</span></div>
+          </div>
+        </article>
+        <article class="voice">
+          <p>“城市漫步那天走了两个小时，我几乎没主动说话，但两个人轮着接，气氛没掉下来过。我后来才明白，一对一私享时段问的那句‘今天哪一刻你最放松’，才是这场二对一初体验的点睛。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=70" alt="体验者周女士的头像" loading="lazy" width="100" height="100">
+            <div><b>周女士</b><span>上海 · 城市漫步</span></div>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">
+        <button class="mini-btn" id="shareBtn" type="button">🔗 分享本页提示</button>
+        <button class="mini-btn" id="reportBtn" type="button">ⓘ 反馈与举报</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#fff" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于二对一初体验，你可能想问</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">二对一初体验和一对一有什么不同？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一对一更依赖你主动输出，二对一初体验由两位陪伴者分担引导与观察。当你不想说话时，另外两个人可以自然接住；当你需要独自消化时，也能留出私享时段。它更适合第一次接触这类服务、还不确定自己节奏的人。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次参加，需要提前准备什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要特别准备。预约时如实填写可接受的时长、话题范围与休息需求即可。二对一初体验会在开始前用十分钟确认边界，比如哪些话题不聊、是否需要安静时段，这些都会被记录并传达给两位陪伴者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果我中途想提前结束怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以随时结束。二对一初体验设置了明确的暂停信号，你只需要说出或做出约定的动作，主陪伴者会立即调整或收尾。未使用的时长可按规则折算，客服会主动说明，不需要你反复解释原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">费用里包含哪些内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面展示的价格包含两位陪伴者的服务时长与基础沟通费用。场地、餐饮与手作材料按项目说明另计，下单前会逐项列清。二对一初体验承诺不在现场追加未告知的费用，若遇到临时加价可直接反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">隐私信息会被怎么处理？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>联系方式与需求记录仅用于本次匹配与回访，不对外展示，也不用于二次营销。二对一初体验采用最小化收集原则，你可以在体验结束后申请删除沟通记录，客服会在三个工作日内完成处理并回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">把第一次，交给一次二对一初体验</h2>
+        <p>如果你还在犹豫，可以先做一次 30 分钟免费需求沟通。不预约、不付费，先把问题问清楚，再决定要不要开始。</p>
+        <button class="btn btn-primary" id="openApply2" type="button">进入预约入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>二对一初体验</h3>
+        <p>专注双人陪伴式初体验服务，用一个更从容的开场，接住每一个第一次。品牌已服务 18 座城市，累计完成体验超 8600 场。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">品牌理念</a></li>
+          <li><a href="#flow">初体验流程</a></li>
+          <li><a href="#programs">体验项目</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务信息</h3>
+        <ul>
+          <li><a href="#story">预约与改期规则</a></li>
+          <li><a href="#story">隐私保护说明</a></li>
+          <li><a href="#voices">体验者反馈</a></li>
+          <li><a href="#faq">费用与退款</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>客服热线：400-000-2026<br>服务时间：每日 10:00–22:00<br>邮箱：hello@erduiyi.example</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 二对一初体验 · 保留所有权利</span>
+      <span>二对一初体验 | 双人陪伴 | 一对一私享体验</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close-x" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约入口</h3>
+    <p id="modalBody">填写你的城市与期望时段，客服会在 2 小时内与你联系，确认二对一初体验的组合与项目。首次沟通免费，不产生任何费用。</p>
+    <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navAnchors = navLinks.querySelectorAll('a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 项目筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#programGrid .exp-item'));
+  var searchInput = document.getElementById('progSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-text') || '') + card.textContent.toLowerCase();
+      var tagOk = currentTag === '全部' || tags.indexOf(currentTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+    searchHint.textContent = visible === 0
+      ? '没有匹配的项目，换个关键词或标签试试。'
+      : '共显示 ' + visible + ' 个二对一初体验项目' + (currentTag === '全部' ? '' : '（标签：' + currentTag + '）') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已记录你的喜欢，谢谢反馈' : '已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，可在客服沟通时提及' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.href.split('#')[0] + (btn.getAttribute('data-link') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('已为你定位到项目区块：' + link);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('open');
+    document.getElementById('closeModal').focus();
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('open')) closeModal();
+  });
+
+  document.getElementById('openApply').addEventListener('click', function(){
+    openModal('预约一次初体验', '请准备好你的城市、可体验时段与希望的项目方向。客服会据此给出两组二对一初体验候选组合，确认前可免费沟通与更换。');
+  });
+  document.getElementById('openApply2').addEventListener('click', function(){
+    openModal('进入预约入口', '首次沟通免费。你可以先说明顾虑，不预约也没关系。确认项目后，二对一初体验会提前发来流程清单，让你知道每一步会发生什么。');
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title: document.title, text: '二对一初体验：让第一次被两个人温柔以待', url: url})
+        .then(function(){ showToast('已调起分享面板'); })
+        .catch(function(){ showToast('可复制地址栏链接分享给朋友'); });
+    } else {
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制，去分享吧'); });
+      } else {
+        showToast('请复制地址栏链接分享给朋友');
+      }
+    }
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈与举报', '如遇内容不实、费用不清或沟通过程中的不适，请在反馈中描述时间、项目与具体情况。我们会在两个工作日内核实，并对二对一初体验的相关流程作出调整。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
